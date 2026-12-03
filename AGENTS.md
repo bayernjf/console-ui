@@ -10,7 +10,7 @@
 3. `docs/README.md`：本仓文档地图。
 4. 全局规范：
    - 文档：`../bayjf/docs/DOC-CONVENTION.md`
-   - Git / 提交：`../bayjf/docs/GIT-CONVENTION.md`
+   - Git / 提交：优先读本地 `../bayjf/docs/GIT-CONVENTION.md`；远程/CI 兜底读 [GitHub](https://github.com/bayernjf/bayjf/blob/dev/docs/GIT-CONVENTION.md)。
    - Tier：`../bayjf/docs/PROJECT-TIER-CONVENTION.md`
 
 ## 硬约束
